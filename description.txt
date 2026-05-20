@@ -1,0 +1,22 @@
+Human Genome Simulation Pack
+
+A collection of interactive 3D Python simulations about the human genome, chromosomes, replication, mutation, gene expression, and trait signaling.
+
+Explore:
+- 23 chromosome pairs floating inside a transparent nucleus
+- human genome replication with forks, polymerases, nucleotides, and repair enzymes
+- genome mutation events including substitutions, deletions, insertions, and duplications
+- gene expression inside a cell, from gene opening to mRNA export and protein building
+- symbolic genome-to-trait signaling for eye color, height markers, and blood type panels
+
+Each simulation is built with VPython and includes animated 3D structures, labels, particles, keyboard controls, reset loops, and autonomous behavior modes.
+
+This pack is separate from the DNA Simulation Pack, Atom & Bonding Simulation Pack, and Cell & Origin of Life Simulation Pack.
+
+These are educational and artistic simulations, not exact molecular biology, genetics, inheritance, medical, or phenotype-prediction models.
+
+Install:
+    pip install -r requirements.txt
+
+Run:
+    python launch.py

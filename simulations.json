@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Human Genome Chromosome Map",
+    "file": "simulations/human_genome_chromosome_map_ai_vpython.py",
+    "type": "VPython simulation",
+    "tags": [
+      "human genome",
+      "chromosomes",
+      "23 pairs",
+      "nucleus",
+      "gene regions",
+      "AI controller"
+    ]
+  },
+  {
+    "title": "Human Genome Replication",
+    "file": "simulations/human_genome_replication_ai_simulation.py",
+    "type": "VPython simulation",
+    "tags": [
+      "human genome",
+      "replication",
+      "forks",
+      "polymerase",
+      "repair enzymes",
+      "AI controller"
+    ]
+  },
+  {
+    "title": "Human Genome Mutation",
+    "file": "simulations/human_genome_mutation_ai_simulation.py",
+    "type": "VPython simulation",
+    "tags": [
+      "human genome",
+      "mutation",
+      "substitution",
+      "deletion",
+      "insertion",
+      "duplication",
+      "AI controller"
+    ]
+  },
+  {
+    "title": "Gene Expression Inside a Cell",
+    "file": "simulations/gene_expression_inside_cell_ai_vpython_fixed_v2.py",
+    "type": "VPython simulation",
+    "tags": [
+      "gene expression",
+      "cell",
+      "nucleus",
+      "mRNA",
+      "ribosomes",
+      "proteins",
+      "AI controller"
+    ]
+  },
+  {
+    "title": "Genome-to-Trait Expression",
+    "file": "simulations/genome_to_trait_expression_ai_simulation.py",
+    "type": "VPython simulation",
+    "tags": [
+      "genome to trait",
+      "signals",
+      "traits",
+      "eye color",
+      "height",
+      "blood type",
+      "AI controller"
+    ]
+  }
+]

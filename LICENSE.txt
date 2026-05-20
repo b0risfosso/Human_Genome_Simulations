@@ -1,0 +1,7 @@
+License
+
+Copyright (c) 2026 Boris Fosso
+
+All rights reserved unless you choose another license.
+
+Before publishing on itch.io, replace this file with the license terms you want.
